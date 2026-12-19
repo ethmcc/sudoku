@@ -22,7 +22,7 @@ In addition to the usual row, column and box constraints, equal digits cannot be
 
 ## Run it
 
-From the repository root with Python 3.9 or later, run any of these commands. The examples and tests use only the standard library.
+From the repository root with Python 3.12 or later, run any of these commands. The examples and tests use only the standard library.
 
 ```sh
 python3 -m examples.miracle
